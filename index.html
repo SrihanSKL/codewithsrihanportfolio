@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code with Srihan</title>
+
+<style>
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body{
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+}
+
+/* Header */
+header{
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+    opacity:0.9;
+}
+
+/* Navbar */
+nav{
+    background:rgba(0,0,0,0.3);
+    padding:15px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    backdrop-filter: blur(10px);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00eaff;
+    transform:scale(1.1);
+}
+
+/* Section titles */
+section{
+    padding:60px 20px;
+}
+
+section h2{
+    font-size:32px;
+    margin-bottom:40px;
+}
+
+/* Cards container */
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+/* Card style */
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    width:250px;
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 15px 40px rgba(0,0,0,0.6);
+}
+
+/* Footer */
+footer{
+    padding:25px;
+    background:rgba(0,0,0,0.4);
+    margin-top:40px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+nav{
+flex-wrap:wrap;
+gap:15px;
+}
+
+header h1{
+font-size:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Hi, Welcome to my website</h1>
+<p>This is my portfolio</p>
+</header>
+
+<nav>
+<a href="#">Contact</a>
+<a href="#">Skills</a>
+<a href="#">Projects</a>
+<a href="#">Email</a>
+<a href="#">About</a>
+</nav>
+
+<section>
+<h2>My Skills</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Python</h3>
+<p>I know Python.</p>
+</div>
+
+<div class="card">
+<h3>HTML</h3>
+<p>I know HTML.</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>I know CSS.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>My Projects</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Modern responsive websites.</p>
+</div>
+
+<div class="card">
+<h3>AI Powered Web App</h3>
+<p>Building intelligent AI based applications.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Code with Srihan</p>
+</footer>
+
+</body>
+</html>
